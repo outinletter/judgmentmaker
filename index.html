@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Judgment Maker</title>
+    <meta name="description" content="Daily judgment training for forecasting, opportunity recognition, systems thinking, ethics, and life strategy.">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Daily practice</p>
+        <h1>Judgment Maker</h1>
+      </div>
+      <div class="date-panel">
+        <span id="activeDate">Loading</span>
+        <strong id="completionCount">0/5</strong>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="todayTitle">
+        <div>
+          <h2 id="todayTitle">Today&apos;s Questions</h2>
+          <p>Five deliberate prompts for clearer decisions in fast-moving systems.</p>
+        </div>
+        <button id="clearToday" type="button">Clear today</button>
+      </section>
+
+      <section id="questionList" class="question-list" aria-live="polite"></section>
+
+      <section class="archive" aria-labelledby="archiveTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Archive</p>
+            <h2 id="archiveTitle">Previous Questions</h2>
+          </div>
+          <select id="archiveSelect" aria-label="Archive date"></select>
+        </div>
+        <div id="archiveList" class="archive-list"></div>
+      </section>
+    </main>
+
+    <template id="questionTemplate">
+      <article class="question-card">
+        <div class="card-topline">
+          <span class="category"></span>
+          <span class="saved-state">Saved</span>
+        </div>
+        <h3></h3>
+        <p class="context"></p>
+        <div class="prompt-block">
+          <h4>Assumptions to examine</h4>
+          <ul class="assumptions"></ul>
+        </div>
+        <div class="prompt-block">
+          <h4>Evidence that would change the conclusion</h4>
+          <ul class="evidence"></ul>
+        </div>
+        <label class="answer-label">
+          Your answer
+          <textarea rows="6" placeholder="Write the judgment you would make, the uncertainty you see, and the next verification step."></textarea>
+        </label>
+        <fieldset class="score-grid">
+          <legend>Self-score</legend>
+          <label>Logic <input type="number" min="0" max="10" step="1" data-score="logic"></label>
+          <label>Originality <input type="number" min="0" max="10" step="1" data-score="originality"></label>
+          <label>Verification <input type="number" min="0" max="10" step="1" data-score="verification"></label>
+          <label>Strategic value <input type="number" min="0" max="10" step="1" data-score="strategicValue"></label>
+        </fieldset>
+      </article>
+    </template>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

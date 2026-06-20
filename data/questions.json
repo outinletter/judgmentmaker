@@ -1,0 +1,127 @@
+{
+  "currentDate": "2026-06-20",
+  "days": [
+    {
+      "date": "2026-06-20",
+      "questions": [
+        {
+          "id": "forecasting",
+          "category": "Forecasting Question",
+          "context": "A widely used AI agent platform announces a major reliability improvement, and several competitors claim similar results within days.",
+          "question": "What outcome is most likely over the next six months: broad enterprise adoption, cautious pilots, or public disappointment?",
+          "assumptions": [
+            "Benchmark gains translate to production reliability.",
+            "Procurement teams can evaluate agent risk quickly.",
+            "Competitors' claims are comparable rather than cosmetic."
+          ],
+          "evidence": [
+            "Independent failure-rate audits across real workflows.",
+            "Enterprise renewal or expansion data.",
+            "A notable security, legal, or cost incident."
+          ]
+        },
+        {
+          "id": "investment-opportunity",
+          "category": "Investment & Opportunity Recognition Question",
+          "context": "A small company sells workflow tools to regulated industries and quietly adds AI review features that reduce manual checking time.",
+          "question": "Is this a durable opportunity, a feature gap that larger platforms will close, or a temporary efficiency story?",
+          "assumptions": [
+            "Domain trust matters more than model capability alone.",
+            "Customers will pay for reduced review burden.",
+            "Large platforms will not bundle the same workflow fast enough."
+          ],
+          "evidence": [
+            "Retention and expansion among compliance-heavy customers.",
+            "Proof that review quality improves, not only speed.",
+            "Platform vendors shipping native substitutes."
+          ]
+        },
+        {
+          "id": "systems-thinking",
+          "category": "Systems Thinking Question",
+          "context": "A city deploys AI-assisted traffic routing that optimizes average commute time but changes congestion patterns around schools and hospitals.",
+          "question": "Where are the second-order effects most likely to appear, and who bears the hidden cost?",
+          "assumptions": [
+            "Average commute time is the right success metric.",
+            "Drivers follow routing recommendations consistently.",
+            "Local congestion can be redistributed without creating inequity."
+          ],
+          "evidence": [
+            "Neighborhood-level delay, safety, and emergency access data.",
+            "Opt-out behavior from drivers and residents.",
+            "Before-and-after impact by time of day."
+          ]
+        },
+        {
+          "id": "human-ethics",
+          "category": "Human Understanding / Ethics / Empathy Question",
+          "context": "A manager uses AI summaries to assess employee performance across meetings, messages, and tickets.",
+          "question": "What would a fair review process require before these summaries influence compensation or promotion?",
+          "assumptions": [
+            "The summaries capture contribution rather than visibility.",
+            "Employees understand what is being evaluated.",
+            "The system can handle context, conflict, and invisible work."
+          ],
+          "evidence": [
+            "Employee access to source evidence and appeal paths.",
+            "Bias testing by role, language, seniority, and work style.",
+            "Cases where human review changes the AI summary."
+          ]
+        },
+        {
+          "id": "life-strategy",
+          "category": "Life Strategy Question",
+          "context": "A professional can either deepen one rare skill or build a broader AI-assisted workflow that makes several common skills faster.",
+          "question": "Which path creates more resilience over the next three years, and what would make you reverse the choice?",
+          "assumptions": [
+            "Rare skill depth remains scarce and valued.",
+            "AI workflow breadth compounds faster than specialization.",
+            "Personal energy and identity fit the chosen path."
+          ],
+          "evidence": [
+            "Market signals for the rare skill.",
+            "Measured output gains from the workflow approach.",
+            "Feedback from people already operating at the desired level."
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-06-19",
+      "questions": [
+        {
+          "id": "forecasting",
+          "category": "Forecasting Question",
+          "context": "A new regulation requires clear disclosure when customers interact with AI agents.",
+          "question": "Will disclosure increase trust, reduce engagement, or become a neutral compliance detail?",
+          "assumptions": [
+            "Users notice and understand disclosure.",
+            "Disclosure changes perceived risk.",
+            "Companies implement it consistently."
+          ],
+          "evidence": [
+            "A/B tests on completion and satisfaction.",
+            "Complaint rates before and after disclosure.",
+            "Enforcement actions or public failures."
+          ]
+        },
+        {
+          "id": "investment-opportunity",
+          "category": "Investment & Opportunity Recognition Question",
+          "context": "A hardware startup claims its edge device can run useful local AI models at far lower energy cost.",
+          "question": "What would separate a real infrastructure shift from a niche hardware story?",
+          "assumptions": [
+            "Local inference demand grows quickly.",
+            "Energy savings outweigh integration friction.",
+            "Cloud providers cannot match the economics."
+          ],
+          "evidence": [
+            "Pilot deployments beyond enthusiasts.",
+            "Total cost comparisons including operations.",
+            "Developer tooling and model support."
+          ]
+        }
+      ]
+    }
+  ]
+}
